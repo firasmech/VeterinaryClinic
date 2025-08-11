@@ -1,0 +1,231 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|c:\\users\\mag_n\\source\\repos\\veterinaryclinicapi\\controllers\\petprofilescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|solutionrelative:controllers\\petprofilescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|c:\\users\\mag_n\\source\\repos\\veterinaryclinicapi\\controllers\\petscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|solutionrelative:controllers\\petscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|c:\\users\\mag_n\\source\\repos\\veterinaryclinicapi\\controllers\\vetdoctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|solutionrelative:controllers\\vetdoctorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|c:\\users\\mag_n\\source\\repos\\veterinaryclinicapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|c:\\users\\mag_n\\source\\repos\\veterinaryclinicapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|c:\\users\\mag_n\\source\\repos\\veterinaryclinicapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|c:\\users\\mag_n\\source\\repos\\veterinaryclinicapi\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|solutionrelative:data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|c:\\users\\mag_n\\source\\repos\\veterinaryclinicapi\\data\\clinicdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|solutionrelative:data\\clinicdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|c:\\users\\mag_n\\source\\repos\\veterinaryclinicapi\\models\\petprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|solutionrelative:models\\petprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|c:\\users\\mag_n\\source\\repos\\veterinaryclinicapi\\models\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|solutionrelative:models\\pet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|c:\\users\\mag_n\\source\\repos\\veterinaryclinicapi\\models\\vetdoctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9173FDEF-7BD6-427F-B925-29726C628BBB}|VeterinaryClinicAPI.csproj|solutionrelative:models\\vetdoctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 334,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PetProfilesController.cs",
+              "DocumentMoniker": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Controllers\\PetProfilesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PetProfilesController.cs",
+              "ToolTip": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Controllers\\PetProfilesController.cs",
+              "RelativeToolTip": "Controllers\\PetProfilesController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAwwGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T19:33:29.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PetsController.cs",
+              "DocumentMoniker": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Controllers\\PetsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PetsController.cs",
+              "ToolTip": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Controllers\\PetsController.cs",
+              "RelativeToolTip": "Controllers\\PetsController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAwwFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T19:32:53.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VetDoctorsController.cs",
+              "DocumentMoniker": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Controllers\\VetDoctorsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\VetDoctorsController.cs",
+              "ToolTip": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Controllers\\VetDoctorsController.cs",
+              "RelativeToolTip": "Controllers\\VetDoctorsController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwFMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T19:32:02.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-06T19:31:13.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA/wCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T19:15:06.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwD4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T19:03:28.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-06T19:02:52.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClinicDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Data\\ClinicDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ClinicDbContext.cs",
+              "ToolTip": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Data\\ClinicDbContext.cs",
+              "RelativeToolTip": "Data\\ClinicDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T19:02:36.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PetProfile.cs",
+              "DocumentMoniker": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Models\\PetProfile.cs",
+              "RelativeDocumentMoniker": "Models\\PetProfile.cs",
+              "ToolTip": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Models\\PetProfile.cs",
+              "RelativeToolTip": "Models\\PetProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T19:01:33.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Pet.cs",
+              "DocumentMoniker": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Models\\Pet.cs",
+              "RelativeDocumentMoniker": "Models\\Pet.cs",
+              "ToolTip": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Models\\Pet.cs",
+              "RelativeToolTip": "Models\\Pet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T19:01:11.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "VetDoctor.cs",
+              "DocumentMoniker": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Models\\VetDoctor.cs",
+              "RelativeDocumentMoniker": "Models\\VetDoctor.cs",
+              "ToolTip": "C:\\Users\\mag_N\\source\\repos\\VeterinaryClinicAPI\\Models\\VetDoctor.cs",
+              "RelativeToolTip": "Models\\VetDoctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T19:00:46.291Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 106,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
